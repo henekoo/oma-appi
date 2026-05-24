@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Plant Observe",
+    "slug": "plant-observe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "plantobserve",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#14532d"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.plantobserve.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Plant Observe uses your location to pin observations on the map.",
+        "NSCameraUsageDescription": "Plant Observe uses the camera for observation photos.",
+        "NSPhotoLibraryUsageDescription": "Plant Observe uses your photo library for observation images."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#14532d"
+      },
+      "backgroundColor": "#14532d",
+      "package": "com.plantobserve.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "plantobserve"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Plant Observe to use your location for observation pins."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "supabaseProjectRef": "omudhbcrklghayidwdrb"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+---
+pid: 19688
+cwd: |
+  C:\Users\henek
+---
+PS C:\Users\henek>

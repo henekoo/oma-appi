@@ -1,0 +1,36 @@
+---
+pid: 38376
+cwd: |
+  C:\Users\henek\.cursor\projects\empty-window
+---
+PS C:\Users\henek\.cursor\projects\empty-window> git init
+git : The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the na
+me, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ git init
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\henek\.cursor\projects\empty-window> git add .
+git : The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the na
+me, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ git add .
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\henek\.cursor\projects\empty-window> git commit -m "first commit"
+git : The term 'git' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the na
+me, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ git commit -m "first commit"
++ ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+PS C:\Users\henek\.cursor\projects\empty-window> 
+ *  History restored 
+
+PS C:\Users\henek\.cursor\projects\empty-window> 
